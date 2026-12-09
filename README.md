@@ -1,18 +1,17 @@
-# Md Hridoy Mia
+<h1 align="center">Md Hridoy Mia</h1>
+<p align="center"><b>Software Engineer | .NET & AI Integration</b><br>Dhaka, Bangladesh</p>
 
-**Software Engineer | .NET & AI Integration**
-
-Software Engineer with 2 years of experience delivering enterprise applications in C#/.NET for hospitality, procurement, and e-commerce clients. Experienced in booking and payment systems, real-time platforms, and AI-integrated services (MCP, RAG, Text-to-SQL), owning features from requirement definition to release.
-
-[Portfolio](https://hridoymia.me/) • [GitHub](https://github.com/hridoyPRGMR) • [LinkedIn](https://linkedin.com/in/hridoy-mia) • [Email](mailto:hridoymia.prgmr@gmail.com)
+<p align="center">
+  <a href="https://hridoymia.me/">Portfolio</a> •
+  <a href="https://linkedin.com/in/hridoy-mia">LinkedIn</a> •
+  <a href="mailto:hridoymia.prgmr@gmail.com">Email</a>
+</p>
 
 ---
 
-## Professional Summary
+## About
 
-- Collaborate directly with product owners and clients to turn business requirements into production features across distributed teams.
-- Specialized in backend engineering, distributed real-time systems, and integrating AI agents into existing REST APIs via Model Context Protocol (MCP).
-- Skilled in end-to-end feature ownership: domain modeling, database architecture, API design, and frontend implementation.
+Software Engineer with 2 years of experience building enterprise C#/.NET applications for hospitality, procurement, and e-commerce clients. I focus on payments, booking systems, and real-time platforms, with hands-on AI work: agents on business APIs (MCP), text-to-SQL, and OCR. I work directly with product owners and clients to take features from requirement to release.
 
 ---
 
@@ -21,65 +20,64 @@ Software Engineer with 2 years of experience delivering enterprise applications 
 | Category | Technologies |
 | :--- | :--- |
 | **Languages** | C#, TypeScript, SQL |
-| **Backend & Data** | .NET, ASP.NET Core, ABP Framework, EF Core, Dapper, REST APIs, PostgreSQL, MySQL |
-| **Architecture** | Domain-Driven Design (DDD), Clean Architecture, CQRS, SOLID, Multi-tenancy |
-| **Frontend** | Angular, React, Next.js, Tailwind CSS, HTML/CSS |
+| **Backend & Data** | .NET, ASP.NET Core, ABP Framework, EF Core, Dapper, REST APIs, PostgreSQL, SQL Server, MySQL |
+| **Architecture** | DDD, Clean Architecture, CQRS, Event-Driven Architecture, Multi-tenancy |
+| **Frontend** | Angular, React, Next.js, Blazor, Tailwind CSS |
 | **Real-Time & Background** | SignalR, MQTT, Hangfire |
-| **AI Technologies** | Model Context Protocol (MCP), RAG, Text-to-SQL, Vector Search (pgvector), Ollama, LLM Integration |
-| **Tools & Infrastructure** | JWT Auth, Role-Based Access Control, xUnit, Docker, Git, Azure DevOps, Jira, Confluence |
+| **AI** | MCP, RAG, Text-to-SQL, pgvector, Ollama, Azure OpenAI, OCR |
+| **Tools & Cloud** | Docker, Azure, GitHub Actions, xUnit, Git, Jira, Azure DevOps |
 
 ---
 
-## Professional Experience
+## Experience
 
-### Software Engineer — Wafi Solutions
+### Software Engineer, Wafi Solutions
 *April 2025 – Present | Dhaka, Bangladesh*
 
-- **nTouch (Hotel Property Management System):** Owned service management routing and SLA tracking, built vendor portal with auto-reassign logic, implemented GL-posted vendor payout ledgers, and fixed concurrency double-booking bugs.
-- **NextX (Technology Procurement Platform):** Exposed business APIs via Model Context Protocol (MCP) to enable AI agents to execute procurement tasks, building underlying backend endpoints and typed Angular contracts.
-- **SwiftAccessHub (Real-Time Parking & Access Control):** Developed live occupancy dashboards, automated hardware entry/exit via MQTT, and scheduled background tasks using Hangfire.
-- **Data Migration Platform:** Built an AI-assisted Text-to-SQL RAG pipeline allowing non-technical users to query database engine schemas in plain text safely.
-- **KhaasFood Grocery eCommerce:** Engineered core storefront and admin features using high-performance Dapper SQL queries.
+- **nTouch (Hotel Property Management System):** Worked directly with the product owner to gather requirements. Integrated the **Paymob payment gateway** with signed-callback checks and duplicate-payment protection. Built a real-time **chat system** on SignalR (staff, guest, and support channels). Eliminated concurrency issues, including double-bookings. Built the **accounting layer**: vendor payout ledger, ZATCA e-invoicing, discount engine, and VAT-aware pricing.
+- **NextX (Technology Procurement Platform):** Exposed **200+ business APIs via MCP** so AI agents can run procurement tasks. Delivered the client's Azure DevOps backlog end to end.
+- **Data Migration Platform:** Built an AI text-to-SQL (RAG) feature that lets non-technical users query data in plain English, running only validated SQL.
+- **SwiftAccessHub (Parking & Access Control):** Built live occupancy dashboards (SignalR), automated vehicle entry and exit through real-time MQTT, and scheduled jobs with Hangfire.
+- **KhaasFood (Grocery E-commerce):** Built the storefront and admin panel with Dapper-optimized queries.
 
-### Junior Software Engineer — Dcastalia Limited
+### Junior Software Engineer, Dcastalia Limited
 *May 2024 – November 2024 | Dhaka, Bangladesh*
 
-- Shipped Laravel e-commerce modules, administrative dashboards, and REST APIs to production within agile sprint cycles.
+- Promoted from Intern on delivery performance. Shipped Laravel e-commerce modules, admin panels, and REST APIs to production.
 
 ---
 
 ## Featured Projects
 
-### [Secure Booking System](https://github.com/hridoyPRGMR)
-*.NET 10 • ASP.NET Core • Angular • PostgreSQL • MediatR • Azure*
-- Built a hotel booking platform with public browsing and admin management using Clean Architecture and CQRS patterns.
-- Implemented JWT authentication, role/permission authorization, Google OAuth, and email password reset workflows.
+### [AI Financial Copilot](https://fincopilot.hridoymia.me/)
+*.NET 10 • Blazor WebAssembly • Azure OpenAI • MCP • Rust • Azure*
+- Finance app with plain-English entry and a multi-agent Copilot that answers from the user's own data through MCP.
+- Rust OCR service for receipt scanning with an LLM fallback (87% correct totals); 800+ tests in CI.
 
 ### [OpsPilotAI](https://github.com/hridoyPRGMR/OpsPilotAI)
-*.NET 10 • ASP.NET Core • PostgreSQL • pgvector • Ollama • Dapper • Docker*
-- Engineered an AI Text-to-SQL platform converting natural language to executable SQL using pgvector schema indexing and Ollama LLM integration.
+*.NET 10 • PostgreSQL • pgvector • Ollama • Docker*
+- Open-source text-to-SQL using pgvector schema search (RAG) and a local LLM, with multi-stage SQL validation.
 
-### [Assignment & Submission Management System](https://github.com/hridoyPRGMR)
-*.NET 10 • ASP.NET Core • Next.js • TypeScript • PostgreSQL • Docker*
-- Created a role-based academic platform with domain-level validation rules, 100+ xUnit tests, and rotating JWT refresh tokens.
+### [Secure Booking System](https://github.com/hridoyPRGMR/secure-booking-system) ([Live](https://hotel-booking.hridoymia.me/))
+*.NET 10 • Angular • PostgreSQL • MediatR • Azure*
+- Hotel booking platform on Clean Architecture and CQRS with JWT auth, load-tested at 150k+ records, with CI/CD to Azure.
 
-### Personal Finance Tracker
-*Java • Spring Boot • React • MySQL*
-- Developed a financial tracking system featuring category filters, live currency exchange rate integration, and expense trend charts.
+### [Assignment & Submission Management System](https://github.com/hridoyPRGMR/assignment-submission-management) ([Live](https://assignment-management-two.vercel.app/))
+*.NET 10 • Next.js • TypeScript • PostgreSQL • Docker*
+- Role-based platform (Admin/Teacher/Student) with ownership-based authorization, audit logging, and 100+ xUnit tests.
 
 ---
 
-## Competitive Programming & Education
+## Competitive Programming
 
-- **Competitive Programming:** Solved 1,000+ problems across LeetCode (1531 rating), Codeforces (1170 rating), CodeChef (1433 rating), and HackerRank (5-star Java). Participant in ICPC regional and inter-university contests.
-- **Education:** BSc in Computer Science & Engineering, University of Information Technology and Sciences (CGPA: 3.49/4.00, 2020–2023).
+Solved **1,000+ problems**: [LeetCode](https://leetcode.com/u/HridoyMia/) (1531), [Codeforces](https://codeforces.com/profile/HridoyMia) (1170), [CodeChef](https://www.codechef.com/users/hridoymiaprgmr) (1433), and [HackerRank](https://www.hackerrank.com/profile/hridoymia_prgmr) (5-star, Java). ICPC regional and inter-university contest participant.
+
+## Education
+
+**B.Sc. in Computer Science & Engineering**, University of Information Technology and Sciences (CGPA 3.49 / 4.00, 2020–2023)
 
 ---
 
 ## Contact
 
-- **Email:** hridoymia.prgmr@gmail.com
-- **Website:** [hridoymia.me](https://hridoymia.me/)
-- **LinkedIn:** [linkedin.com/in/hridoy-mia](https://linkedin.com/in/hridoy-mia)
-```<FollowUp>
-<Suggest>Would you like me to tailor any specific section or add badges for your personal
+📧 [hridoymia.prgmr@gmail.com](mailto:hridoymia.prgmr@gmail.com) • 🌐 [hridoymia.me](https://hridoymia.me/) • 💼 [LinkedIn](https://linkedin.com/in/hridoy-mia)
